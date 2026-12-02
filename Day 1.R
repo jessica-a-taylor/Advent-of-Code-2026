@@ -3,7 +3,7 @@
 
 # Identify three most common IDs
 
-ID_list <- read.table("Day 1.1.txt")
+ID_list <- read.table("Day 1.txt")
 mostCommon <- sort(table(ID_list))[(length(table(ID_list))-2):length(table(ID_list))]
 
 # 245*857*198
