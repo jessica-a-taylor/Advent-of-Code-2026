@@ -4,8 +4,6 @@ library(hash)
 library(stringr)
 library(gtools)
 
-buttons <- read.table("Day 5 demo.txt", header = FALSE)
-
 bksp <- function(x) {
   if (x != 0 & length(strsplit(as.character(x), "")[[1]]) > 1) {
     x <- strsplit(as.character(x), "")[[1]]
